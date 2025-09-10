@@ -1,6 +1,6 @@
 # 🧪 Proyecto de API Testing – Gestión de Usuarios con GoRest API
 
-Este proyecto muestra mi capacidad como QA para diseñar, ejecutar y automatizar pruebas funcionales sobre una API REST pública, documentando cada paso y generando reportes claros.
+Este proyecto QA es para diseñar, ejecutar y automatizar pruebas funcionales sobre una API REST pública, documentando cada paso y generando reportes claros.
 
 ---
 
@@ -81,5 +81,6 @@ GET con ID inválido no devuelve 404
 Cobertura de pruebas para una API pública
 Uso de Postman + Newman + automatización
 Documentación clara para equipos técnicos
+
 
 
