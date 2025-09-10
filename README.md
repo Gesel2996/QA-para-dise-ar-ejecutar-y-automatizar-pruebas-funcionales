@@ -1,0 +1,1 @@
+# QA-para-dise-ar-ejecutar-y-automatizar-pruebas-funcionales
